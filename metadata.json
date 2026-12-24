@@ -1,0 +1,6 @@
+{
+  "name": "Study Routine",
+  "description": "Offline Class 11 Science daily study routine tracker with local Room storage, subject tags, edit/delete, and reset day.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
